@@ -1,0 +1,11 @@
+C:\Users\polin\TelegramNotifier\src\SimpleApp\bin\Debug\net8.0\SimpleApp.deps.json
+C:\Users\polin\TelegramNotifier\src\SimpleApp\bin\Debug\net8.0\SimpleApp.dll
+C:\Users\polin\TelegramNotifier\src\SimpleApp\bin\Debug\net8.0\SimpleApp.pdb
+C:\Users\polin\TelegramNotifier\src\SimpleApp\obj\Debug\net8.0\SimpleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\polin\TelegramNotifier\src\SimpleApp\obj\Debug\net8.0\SimpleApp.AssemblyInfoInputs.cache
+C:\Users\polin\TelegramNotifier\src\SimpleApp\obj\Debug\net8.0\SimpleApp.AssemblyInfo.cs
+C:\Users\polin\TelegramNotifier\src\SimpleApp\obj\Debug\net8.0\SimpleApp.csproj.CoreCompileInputs.cache
+C:\Users\polin\TelegramNotifier\src\SimpleApp\obj\Debug\net8.0\SimpleApp.dll
+C:\Users\polin\TelegramNotifier\src\SimpleApp\obj\Debug\net8.0\refint\SimpleApp.dll
+C:\Users\polin\TelegramNotifier\src\SimpleApp\obj\Debug\net8.0\SimpleApp.pdb
+C:\Users\polin\TelegramNotifier\src\SimpleApp\obj\Debug\net8.0\ref\SimpleApp.dll
