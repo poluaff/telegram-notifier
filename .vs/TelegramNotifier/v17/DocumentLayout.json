@@ -30,8 +30,12 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -40,7 +44,7 @@
               "RelativeDocumentMoniker": "tests\\SimpleApp.Tests\\UnitTest1.cs",
               "ToolTip": "C:\\Users\\polin\\TelegramNotifier\\tests\\SimpleApp.Tests\\UnitTest1.cs",
               "RelativeToolTip": "tests\\SimpleApp.Tests\\UnitTest1.cs",
-              "ViewState": "AgIAACoAAAAAAAAAAAAnwD4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBAAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-02T10:21:24.91Z",
               "EditorCaption": ""
@@ -48,19 +52,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "SimpleApp.Tests",
+              "Title": "SimpleApp.Tests.csproj",
               "DocumentMoniker": "C:\\Users\\polin\\TelegramNotifier\\tests\\SimpleApp.Tests\\SimpleApp.Tests.csproj",
               "RelativeDocumentMoniker": "tests\\SimpleApp.Tests\\SimpleApp.Tests.csproj",
               "ToolTip": "C:\\Users\\polin\\TelegramNotifier\\tests\\SimpleApp.Tests\\SimpleApp.Tests.csproj",
               "RelativeToolTip": "tests\\SimpleApp.Tests\\SimpleApp.Tests.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-04-02T10:20:17.8Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+              "WhenOpened": "2026-04-02T10:20:17.8Z"
             },
             {
               "$type": "Document",
@@ -72,8 +71,7 @@
               "RelativeToolTip": "src\\SimpleApp\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-02T10:13:54.009Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-02T10:13:54.009Z"
             },
             {
               "$type": "Document",
@@ -85,21 +83,19 @@
               "RelativeToolTip": "src\\SimpleApp\\Calculator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-02T10:12:18.414Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-02T10:12:18.414Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "SimpleApp",
+              "Title": "SimpleApp.csproj",
               "DocumentMoniker": "C:\\Users\\polin\\TelegramNotifier\\src\\SimpleApp\\SimpleApp.csproj",
               "RelativeDocumentMoniker": "src\\SimpleApp\\SimpleApp.csproj",
               "ToolTip": "C:\\Users\\polin\\TelegramNotifier\\src\\SimpleApp\\SimpleApp.csproj",
               "RelativeToolTip": "src\\SimpleApp\\SimpleApp.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-04-02T10:11:42.632Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-02T10:11:42.632Z"
             }
           ]
         }
